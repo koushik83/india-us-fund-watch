@@ -1,6 +1,6 @@
 {
-  "checked_at_ist": "2026-12-06T13:47+05:30",
-  "last_daily": "2026-12-06",
+  "checked_at_ist": "2026-12-07T14:32+05:30",
+  "last_daily": "2026-12-07",
   "source": "kuvera",
   "funds": {
     "8133-GR": {
@@ -37,18 +37,18 @@
     },
     "EDUSD1-GR": {
       "name": "Edelweiss US Value Equity Off Shore",
-      "lump": "N",
+      "lump": "Y",
       "sip": "N",
       "lump_min": 100.0,
-      "lump_max": 100000.0,
+      "lump_max": 25000.0,
       "sip_min": 100.0
     },
     "EDUTD1-GR": {
       "name": "Edelweiss US Technology Equity FoF",
-      "lump": "N",
+      "lump": "Y",
       "sip": "N",
       "lump_min": 100.0,
-      "lump_max": 100000.0,
+      "lump_max": 25000.0,
       "sip_min": 100.0
     },
     "ESNQGD-GR": {
