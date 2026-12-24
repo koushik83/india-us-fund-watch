@@ -1,6 +1,6 @@
 {
-  "checked_at_ist": "2026-12-23T12:07+05:30",
-  "last_daily": "2026-12-23",
+  "checked_at_ist": "2026-12-24T12:18+05:30",
+  "last_daily": "2026-12-24",
   "source": "kuvera",
   "funds": {
     "8133-GR": {
@@ -37,7 +37,7 @@
     },
     "EDUSD1-GR": {
       "name": "Edelweiss US Value Equity Off Shore",
-      "lump": "Y",
+      "lump": "N",
       "sip": "N",
       "lump_min": 100.0,
       "lump_max": 25000.0,
