@@ -1,6 +1,6 @@
 {
-  "checked_at_ist": "2026-12-31T12:58+05:30",
-  "last_daily": "2026-12-31",
+  "checked_at_ist": "2027-01-01T13:12+05:30",
+  "last_daily": "2027-01-01",
   "source": "kuvera",
   "funds": {
     "8133-GR": {
@@ -45,7 +45,7 @@
     },
     "EDUTD1-GR": {
       "name": "Edelweiss US Technology Equity FoF",
-      "lump": "Y",
+      "lump": "N",
       "sip": "N",
       "lump_min": 100.0,
       "lump_max": 25000.0,
